@@ -1,0 +1,3 @@
+packages are basically folders.
+Multiple classes with same name can be created in different com.ayush.packages but not in the same package.
+Package create compartments for your classes.

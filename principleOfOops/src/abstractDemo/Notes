@@ -1,0 +1,4 @@
+You cannot create object of abstract class.
+You have to override the methods of abstract class before trying to make a object of it.
+As static methods cannot be overriden , you cannot create abstract static methods.
+but you can have static methods inside an abstract class.

@@ -1,0 +1,4 @@
+Generics are ways to express multiple types of similar data in one class.
+Bounded generics : When you extend the generic , it is bounded by the class it extends.
+Generics can extend One class and One interface at once by the syntax -> <T extends className & interfaceName>
+

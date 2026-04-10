@@ -1,0 +1,6 @@
+Polymorphism means many ways to represent a single entity or item.
+<---Dynamic Polymorphism--->
+Achieved by Method Overloading.
+Method overloading : Creating functions with the same name but passing different arguments causes no error.
+This is dynamic memory allocation i.e. memory is allocated at run time.
+Order of the type should be different i.e. (int a , int b) && (int b , int a) gives error but (String a , int b) && (int b , String a) doesn't.

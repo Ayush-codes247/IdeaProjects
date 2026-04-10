@@ -1,0 +1,5 @@
+Such properties that are not directly related to objects are called static variables/methods.
+To access static variables we do not use 'this' keyword instead we just use the 'class name.property'.
+Static variables are only present inside the class and any reference variable cannot access it directly.
+Static variables can be accessed without creating the object.
+You cannot use this keyword inside static methods.

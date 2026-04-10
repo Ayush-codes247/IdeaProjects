@@ -1,0 +1,7 @@
+There are 4 types of access controls :
+i) Private : private var/methods are only accessible in the class they are defined.
+ii) Public : public var/methods are accessible to everyone.
+iii) default : only accessible inside the package.
+iv) Protected : Can be accessed in subclasses of other packages.
+
+To access hidden data we use public methods that we can obtain using getters and setters.

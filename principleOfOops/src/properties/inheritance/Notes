@@ -1,0 +1,11 @@
+Parent class and Child class or Superclass and Subclass
+
+Child class = Properties of Parent class + other properties of itself.
+Child class can access the properties of its parent class.
+
+It is actually the type of reference variable and not the type of object that determines what members can be accessed.
+
+Super keyword is used to call the constructor of the main class.
+We may use super.(variable) to specifically access a variable inside parent class.
+this keyword also works but if two variable having same name are present in parent and child class both ,
+then this.(var) will access the one present in child and not the one in parent.

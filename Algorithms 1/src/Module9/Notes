@@ -1,0 +1,4 @@
+Binary Heap Properties:
+    Largest Key is at a[1]. We leave a[0] empty.
+    Parent of node at k is at k/2.
+    Child of node k is at 2k and 2k + 1.
